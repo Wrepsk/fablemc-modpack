@@ -6,6 +6,21 @@ hash = "3f910a2722d6884203aba5eee8f5c129ea3c2e0b78bc683b2d7b5604fec755f5"
 metafile = true
 
 [[files]]
+file = "mods/aquamirae.pw.toml"
+hash = "59f9ea64b87d219b3a3b75b1622cbe5eaa13748b8c657a40d38c0622e1c55e2c"
+metafile = true
+
+[[files]]
+file = "mods/fragmentum-neoforge.pw.toml"
+hash = "59d115ad7ac689d4c3f62ab8c68c1606fb4c684232abe22dc8f1af95a8861dc5"
+metafile = true
+
+[[files]]
+file = "mods/geckolib.pw.toml"
+hash = "196cf656ac9680b747d4059ac3d5124800088a6e2bcbc2c5118b22d41e7d21fd"
+metafile = true
+
+[[files]]
 file = "mods/sodium.pw.toml"
 hash = "e2d5a7bb3141eaab0bcad934ca6cec146c10d3833e0f6d2454fccedf7f52ee7a"
 metafile = true
