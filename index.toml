@@ -51,6 +51,11 @@ hash = "3718e8a37d0dc2939cc350cce74bcb9c36b59f48baf4560e62804f7ca6478185"
 metafile = true
 
 [[files]]
+file = "mods/plushie-buddies.pw.toml"
+hash = "3e565bd0d88160ee3ae25abe8e4139c0b18ad009b70a8563d317ec247e93b1f5"
+metafile = true
+
+[[files]]
 file = "mods/sodium.pw.toml"
 hash = "e2d5a7bb3141eaab0bcad934ca6cec146c10d3833e0f6d2454fccedf7f52ee7a"
 metafile = true
