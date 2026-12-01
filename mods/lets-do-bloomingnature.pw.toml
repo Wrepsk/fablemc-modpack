@@ -1,0 +1,13 @@
+name = "[Let's Do] BloomingNature"
+filename = "letsdo-bloomingnature-neoforge-1.1.13.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "0964bf3824da6c3b67827474b1193fa32dc90a6b"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 9749073
+project-id = 962885
