@@ -1,0 +1,13 @@
+name = "Chiikawa"
+filename = "chiikawa-neoforge-1.21.1-0.1.4.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "812320cacd7c3e8ff98b5fe9aac80ef43987621d"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 9449716
+project-id = 1106419
