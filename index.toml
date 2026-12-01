@@ -971,6 +971,11 @@ hash = "ea93757efb4784b6ac2693fa7165567455ead77f4a1bd358a9d9bbde3e2ed345"
 metafile = true
 
 [[files]]
+file = "mods/lets-do-farm-charm.pw.toml"
+hash = "656c593ace51b0153ab49d30e9f391c58ef9d4df724d011bf4c6cc9202508a9d"
+metafile = true
+
+[[files]]
 file = "mods/lets-do-foundation.pw.toml"
 hash = "1462d783a4cf72595fb4380717d9e399c57b5018aa8a1d662b1379b6fb9e7fbf"
 metafile = true
