@@ -1,0 +1,13 @@
+name = "Mekanism Pipez Fix"
+filename = "Mekanism Pipez Fix-1.21.1-1.0.1.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "67591c81eb6bfdfb901fe3a04147f7d8beed9c23"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 7661970
+project-id = 1233861
