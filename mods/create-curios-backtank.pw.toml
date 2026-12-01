@@ -1,0 +1,13 @@
+name = "Create: Curios Backtank"
+filename = "create_curios_backtank-neoforge-1.21.1-1.0.2.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "39535a4135422733ded077d46696492d252d8403"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 9207977
+project-id = 1096864
