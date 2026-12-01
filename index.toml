@@ -666,7 +666,6 @@ hash = "867ba7af9bce1848275eb2e8fc619e78b3654a4946a9e906f2273fd8bacc1584"
 metafile = true
 
 [[files]]
-<<<<<<< Updated upstream
 file = "mods/creativecore.pw.toml"
 hash = "1284134a268c1d328ad7f0e7e49302c8d45f4bdf93830312a5a9463b19310108"
 metafile = true
@@ -674,7 +673,9 @@ metafile = true
 [[files]]
 file = "mods/cristel-lib.pw.toml"
 hash = "c76891545fb28fbcd2c280cf451ad98a463f8a17a50e0eee8a33b3b410743711"
-=======
+metafile = true
+
+[[files]]
 file = "mods/croptopia-delight.pw.toml"
 hash = "642c08a1d66773082cdffcbf262f963bf600e1e1e81323f3dc7f787872fa0017"
 metafile = true
@@ -682,7 +683,6 @@ metafile = true
 [[files]]
 file = "mods/croptopia.pw.toml"
 hash = "f4a74eca4d76cbe003e7fd3832ae57a390177813dfb01f30944a2feed97d6bcf"
->>>>>>> Stashed changes
 metafile = true
 
 [[files]]
@@ -726,7 +726,6 @@ hash = "8491436f99726aff4cd90644496679665f910b51822d9aac38401d0c70dfc61a"
 metafile = true
 
 [[files]]
-<<<<<<< Updated upstream
 file = "mods/enchantment-descriptions.pw.toml"
 hash = "f9e6dd1d85322833d9d3440446e569340ef52e23a5ce2149ddedec1c49b24efc"
 metafile = true
@@ -734,10 +733,11 @@ metafile = true
 [[files]]
 file = "mods/entityculling.pw.toml"
 hash = "3287034ce859e94fb7ad5b70eddca49b626add332b6722d3cf66904cf36e87cf"
-=======
+metafile = true
+
+[[files]]
 file = "mods/epherolib.pw.toml"
 hash = "bb3972a97a3915f202ce571fc7b943b2055119a0d70404424505e4dbc811958c"
->>>>>>> Stashed changes
 metafile = true
 
 [[files]]
@@ -956,7 +956,6 @@ hash = "031e809b62d4d70a66be3e68ab7deeffba17027bb785c83b95c6dcfd4a4e6a8d"
 metafile = true
 
 [[files]]
-<<<<<<< Updated upstream
 file = "mods/legendary-tooltips.pw.toml"
 hash = "90884d8e75897120ad7e7a6fc4ad3ab2a08bcf050286a98cac27c7412e043a68"
 metafile = true
@@ -967,9 +966,6 @@ hash = "0f04f325e69159d49ef7ad0593d9fa2caaca3825bc519b3d54c253bfcb0ae435"
 metafile = true
 
 [[files]]
-file = "mods/lionfish-api.pw.toml"
-hash = "c27c2b642deba3609c6e5741ee6360cb8d760e5bf5b2595fd4fa01c01dc5f074"
-=======
 file = "mods/lets-do-addon-compat.pw.toml"
 hash = "f90c71612f382ce51f0f94ce68a2896b79f81b3829ddedb306a60626710680b2"
 metafile = true
@@ -1017,7 +1013,11 @@ metafile = true
 [[files]]
 file = "mods/lets-do-wildernature.pw.toml"
 hash = "76e472c19dae7c47e85a15eb4111f032f7594987246d26aa365a742931f21840"
->>>>>>> Stashed changes
+metafile = true
+
+[[files]]
+file = "mods/lionfish-api.pw.toml"
+hash = "c27c2b642deba3609c6e5741ee6360cb8d760e5bf5b2595fd4fa01c01dc5f074"
 metafile = true
 
 [[files]]
@@ -1191,13 +1191,13 @@ hash = "694d12649998576224bbaa1b13939e1fd6e099320d73a0c5304e442f3c037652"
 metafile = true
 
 [[files]]
-<<<<<<< Updated upstream
-file = "mods/ranged-weapon-api.pw.toml"
-hash = "7b27685bc91fe528edbfbfef08914defd1d66b8e2e064e8ced97441ea51c3395"
-=======
 file = "mods/pylons.pw.toml"
 hash = "82acd60100d09ee3b5ba08a4da07ae2c733e10493682ce30a4b044577d7ab43f"
->>>>>>> Stashed changes
+metafile = true
+
+[[files]]
+file = "mods/ranged-weapon-api.pw.toml"
+hash = "7b27685bc91fe528edbfbfef08914defd1d66b8e2e064e8ced97441ea51c3395"
 metafile = true
 
 [[files]]
@@ -1216,10 +1216,11 @@ hash = "c0cbef163bb6f2183f6db52e30a6284679e37a517d8deeeb5b18a2fdd622750c"
 metafile = true
 
 [[files]]
-<<<<<<< Updated upstream
 file = "mods/relics-mod.pw.toml"
 hash = "172fe59575e57fff2ffaf461532c74b6bb7b7ce499adefd72b4f4038cc6ac555"
-=======
+metafile = true
+
+[[files]]
 file = "mods/repurposed-structures.pw.toml"
 hash = "00e909b9e0ad9c7284a5f3c4b41add9211e1e89b35bfc6dcb514dd832d8a7ce8"
 metafile = true
@@ -1227,7 +1228,6 @@ metafile = true
 [[files]]
 file = "mods/resourceful-config.pw.toml"
 hash = "89d21f5da7fea8b1197c6e8e5215d45f7400844560e0f7c179d3c6145bd36a95"
->>>>>>> Stashed changes
 metafile = true
 
 [[files]]
@@ -1346,7 +1346,6 @@ hash = "ee22b07da1f1e16d2d4a5e3f49c6e979f9fb3612d802870c2a879578007c87e2"
 metafile = true
 
 [[files]]
-<<<<<<< Updated upstream
 file = "mods/sound-physics-remastered.pw.toml"
 hash = "c2d8bd7f51d94396d6d2d4d88e022d4019d0c904b87deb707f7fbe674a93872f"
 metafile = true
@@ -1362,9 +1361,6 @@ hash = "6bed5c00c8365c2170ce3c9fa11116a07af8dfe7cb588e627cbb6e6073d2276b"
 metafile = true
 
 [[files]]
-file = "mods/structure-pool-api.pw.toml"
-hash = "1973f5f616c0af6a1d82c051d21d59af685de5048964b9dd45c6e52aa6684f05"
-=======
 file = "mods/structure-essentials-forge-fabric.pw.toml"
 hash = "7eef3e77e4800e7d58cf79919e67b7f4ed10db8ed66e54aca64340657639168e"
 metafile = true
@@ -1372,7 +1368,11 @@ metafile = true
 [[files]]
 file = "mods/structure-layout-optimizer.pw.toml"
 hash = "06d5443b746e7143ec84328202670f97150ce64af641914661f71f472c90075e"
->>>>>>> Stashed changes
+metafile = true
+
+[[files]]
+file = "mods/structure-pool-api.pw.toml"
+hash = "1973f5f616c0af6a1d82c051d21d59af685de5048964b9dd45c6e52aa6684f05"
 metafile = true
 
 [[files]]
@@ -1441,7 +1441,6 @@ hash = "b2af637f4198d9bfee97e9b3b3ee298ac9b5d25d656188c698489d0d56f716f5"
 metafile = true
 
 [[files]]
-<<<<<<< Updated upstream
 file = "mods/what-are-they-up-to.pw.toml"
 hash = "61387d427f7c5bfd71df275f731384b70ae12f6b1e520ee9e232ae8c175d42bd"
 metafile = true
@@ -1454,7 +1453,9 @@ metafile = true
 [[files]]
 file = "mods/wizards.pw.toml"
 hash = "37eaf697e77db2ddac78184ca743a7876e60ea2c11c886baa128e56192dce994"
-=======
+metafile = true
+
+[[files]]
 file = "mods/xycraft-machines.pw.toml"
 hash = "db70f72a657e713def1432d7ebd5ccb507596719857e77cb30a6ea889dd6e08f"
 metafile = true
@@ -1467,5 +1468,4 @@ metafile = true
 [[files]]
 file = "mods/xycraft.pw.toml"
 hash = "d5791016a751ab3b6b0150effa5beb7e149637e5ac184c7913872bef58e2e87c"
->>>>>>> Stashed changes
 metafile = true
