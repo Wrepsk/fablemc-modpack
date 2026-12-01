@@ -66,6 +66,11 @@ hash = "8015943cacec9b903e5099541e8e722c76f8b2a4658ee17ec5594a3c6f00d39a"
 metafile = true
 
 [[files]]
+file = "mods/mekanism-more-machine.pw.toml"
+hash = "1ae2201a9318f0812587573e893dd525470276aa379fa0413265a82830658267"
+metafile = true
+
+[[files]]
 file = "mods/mekanism.pw.toml"
 hash = "290b13afab94146d1159d821b73c8c98f5299b4df75fd28e826f9fd409e9bb40"
 metafile = true
