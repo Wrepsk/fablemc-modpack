@@ -1,0 +1,13 @@
+name = "Waystones: Sable (Create Aeronautics Addon)"
+filename = "waystonessable-2.0.0-SNAPSHOT.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "a1232c2ba255dffecfe7e24551928eaec503f472"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 9588137
+project-id = 1524471
