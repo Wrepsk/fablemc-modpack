@@ -31,13 +31,13 @@ hash = "2f55e658c7e7883e095945e2a1b56f07e89262ca5dd95cba95ce4d39f3d27eef"
 metafile = true
 
 [[files]]
-file = "mods/chat-heads.pw.toml"
-hash = "c0ca662c9d8b43a84d9aa5d90f1b537dea24fa9b69f031b46af31023a95424eb"
+file = "mods/balm.pw.toml"
+hash = "e026ed289b4581cbe935dc9d23c5a4847844058e7608dfb490b500ba991201b2"
 metafile = true
 
 [[files]]
-file = "mods/balm.pw.toml"
-hash = "9aee12cd43dcf471f23d1dc7da556fbaadf3831fe6f699925a9d79915376b6a9"
+file = "mods/chat-heads.pw.toml"
+hash = "c0ca662c9d8b43a84d9aa5d90f1b537dea24fa9b69f031b46af31023a95424eb"
 metafile = true
 
 [[files]]
@@ -51,6 +51,16 @@ hash = "5987547eaf886f5c1db7876180f7a74a9f7ab4c55b81d68c00d19f08e59914b3"
 metafile = true
 
 [[files]]
+file = "mods/controlling.pw.toml"
+hash = "5b574afd2ba5ef55d988024507eec407c2000ca3cf365bee202ecc22b517b16e"
+metafile = true
+
+[[files]]
+file = "mods/crafting-tweaks.pw.toml"
+hash = "701b2cfd4077e0c1bb4958a6bc55908fae4ad0cc13a46bfa0ba06aebb3c713ab"
+metafile = true
+
+[[files]]
 file = "mods/crash-assistant.pw.toml"
 hash = "803c9039c6d61d2fd16fec7c342de0fe2a6c62fd153c9d8d723e87b280879f30"
 metafile = true
@@ -61,23 +71,13 @@ hash = "0f94eeecbbcd83dcfbeccebb9bbfcd284f6bb8e5dfc3bd4c860ffeaaa8a346ee"
 metafile = true
 
 [[files]]
-file = "mods/controlling.pw.toml"
-hash = "266b2697108be0079af340133ffb1e06a2064f72931dfec4d4ce085eaa986b08"
-metafile = true
-
-[[files]]
-file = "mods/crafting-tweaks.pw.toml"
-hash = "9942062b933fc042f551ff9539c81ca37ef8e97eec7d35f7800805a9d285b956"
-metafile = true
-
-[[files]]
 file = "mods/farmers-delight.pw.toml"
 hash = "95a5446bc19b22aebde9233839c7ca8bbea7913bf8bebf2165b093c42c6c6630"
 metafile = true
 
 [[files]]
 file = "mods/ferritecore.pw.toml"
-hash = "dff824171060c79b327a4880c2f0546c727a041a489ef3af643ec2dcd9cd0c48"
+hash = "936d9a916aba47c86db0571c8898ea0505c26505606b27bd56ebc99f03876362"
 metafile = true
 
 [[files]]
@@ -117,7 +117,7 @@ metafile = true
 
 [[files]]
 file = "mods/lootr.pw.toml"
-hash = "ff152357ebb175e8e8c58ecda4f9814d398c5668f3311b0ad6a4afcb1dc26d13"
+hash = "ff4768f2f7350ad3ce90d9a1a22fceaa2551bc03e435cd492e8482ca5a7657a9"
 metafile = true
 
 [[files]]
@@ -136,6 +136,11 @@ hash = "761311499ddd412404fd9675b7a29058387ad08be4d4da8dec82d7c77dc9fc55"
 metafile = true
 
 [[files]]
+file = "mods/mouse-tweaks.pw.toml"
+hash = "0667ccc2d8c1ec099ca151c0b6347f248791c7060a5e9d3f51da5c435dfa13fb"
+metafile = true
+
+[[files]]
 file = "mods/natures-compass.pw.toml"
 hash = "3b12f3da76a83a57455117542a21d18117192c325be1c315dae04deafdc9b85a"
 metafile = true
@@ -143,11 +148,6 @@ metafile = true
 [[files]]
 file = "mods/not-enough-animations.pw.toml"
 hash = "b82d39ac17a1e46481d7d62cdab7782ff3751e7cf9b8a9509e8c6e9a73bcd6fb"
-metafile = true
-
-[[files]]
-file = "mods/mouse-tweaks.pw.toml"
-hash = "2bdee19bd39b4bd411d7c858a7978ca9d2bdda41c1cf15920ea6be0014663f79"
 metafile = true
 
 [[files]]
@@ -166,11 +166,6 @@ hash = "8b5ab549891b36616a811513efc3848a370730115fddd8d119c7202a993d10b7"
 metafile = true
 
 [[files]]
-file = "mods/polymorph.pw.toml"
-hash = "2e2af1cc71b69b26ae87bcb78d75fb0186d690ee1b85d8d4586eec112aa51b66"
-metafile = true
-
-[[files]]
 file = "mods/productive-metalworks.pw.toml"
 hash = "8d450001fd7b0e88896f57c20cf75cb367ef084d93699825d25d815cf22c1443"
 metafile = true
@@ -181,13 +176,13 @@ hash = "8106655a48c2a0e67771c32f092a2904eb6e0f31df26c031f38a9b9004dd9fb9"
 metafile = true
 
 [[files]]
-file = "mods/selene.pw.toml"
-hash = "5951c8a5dbb3919e74aba309db43428230d6f61d22310d5a6595130e73913531"
+file = "mods/searchables.pw.toml"
+hash = "d07269b4b8629afbc3a20c0b095ee99bfa11b967a2e99804322eeccd9f88e4c9"
 metafile = true
 
 [[files]]
-file = "mods/searchables.pw.toml"
-hash = "6c0fac550bb053ee2728144a28819835823dcc6d04ad7897750431fe55100e53"
+file = "mods/selene.pw.toml"
+hash = "5951c8a5dbb3919e74aba309db43428230d6f61d22310d5a6595130e73913531"
 metafile = true
 
 [[files]]
