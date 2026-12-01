@@ -746,6 +746,11 @@ hash = "af78bb5306aa88d89bdc0274e6a9541283e61e39e2df92516a965866b79ff3bd"
 metafile = true
 
 [[files]]
+file = "mods/veil-lib.pw.toml"
+hash = "40de00f6ea9aaf794eab1d5008d42926c5666f729f03afb16e7aba17aed54ddd"
+metafile = true
+
+[[files]]
 file = "mods/waystones-sable.pw.toml"
 hash = "98b1978fa5672815d9e941ecc1cc0702ba32da238fd9c98f61a67ed818d943e8"
 metafile = true
