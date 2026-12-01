@@ -1,2 +1,6 @@
 hash-format = "sha256"
-files = []
+
+[[files]]
+file = "mods/sodium.pw.toml"
+hash = "e2d5a7bb3141eaab0bcad934ca6cec146c10d3833e0f6d2454fccedf7f52ee7a"
+metafile = true
