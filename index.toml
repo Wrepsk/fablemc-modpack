@@ -261,11 +261,6 @@ hash = "9b7fe1a9dfed7d06966ae72343184d605ee36f6c2b5e60a589aff2a2df63b830"
 metafile = true
 
 [[files]]
-file = "mods/create-better-fps.pw.toml"
-hash = "ec24850fc5b483889ac43bca926720fe80d8779aa69ec8db5e70c5a6bc57909f"
-metafile = true
-
-[[files]]
 file = "mods/create-better-motors.pw.toml"
 hash = "7043a3417d67c6e987ceecd5124474eb0b153324bcd12c5b5de56ef7422771af"
 metafile = true
