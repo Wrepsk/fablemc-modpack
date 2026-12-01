@@ -7,26 +7,6 @@ metafile = true
 
 [[files]]
 file = "mods/advancedae.pw.toml"
-hash = "361a6afe298a1a3265be267647ce95ae1743306a9b9e416c71887ca33ea14838"
-metafile = true
-
-[[files]]
-file = "mods/ae2-mega-things.pw.toml"
-hash = "e71b202da5d182dd538f92cddd23ca3d1018af33034c3b0a2a24dbdecc147e3e"
-metafile = true
-
-[[files]]
-file = "mods/ae2-things-forge.pw.toml"
-hash = "67b76e29b60a2869859d15a85ff2ba4377a0a21c9ad57f3213ec866605ca04c5"
-metafile = true
-
-[[files]]
-file = "mods/ae2-universal-press.pw.toml"
-hash = "2e1353ec6781210df5f8857a05587218c9b49049630ba965f6534bd4c77fb4a2"
-metafile = true
-
-[[files]]
-file = "mods/advancedae.pw.toml"
 hash = "1734e521def88cdf98ea59deb4a2a64bed84c660f65a5e7415cc6bdfc423b27b"
 metafile = true
 
@@ -48,11 +28,6 @@ metafile = true
 [[files]]
 file = "mods/aeronautics-claims.pw.toml"
 hash = "991aeb4b33aa61f696cda23e1479aa37c8a42e5750d569cd2e399fa88b64dea7"
-metafile = true
-
-[[files]]
-file = "mods/alexs-mobs-1-21-1-port.pw.toml"
-hash = "0fc35985198796f241aab470a6fcc8e1bad59e8e2ab459371cca1ec27a404755"
 metafile = true
 
 [[files]]
@@ -107,26 +82,6 @@ metafile = true
 
 [[files]]
 file = "mods/better-advanced-tooltips.pw.toml"
-hash = "6f9cacbb3f6fc5de80684955becba7aeefc045673f892f62d3c8647b0b48ef5b"
-metafile = true
-
-[[files]]
-file = "mods/bookshelf.pw.toml"
-hash = "8ae7e5086f861612f304c49c1fe49df70e65ae49a13c913edd4e26fb8a81c58f"
-metafile = true
-
-[[files]]
-file = "mods/botany-pots.pw.toml"
-hash = "52d6569f7c80c1aabc66affd609aca49d34f764017bea53db38838e3ea8a7565"
-metafile = true
-
-[[files]]
-file = "mods/botany-trees.pw.toml"
-hash = "eebf9cd1384e6a4610133275148a908fe2e3717f1096737a8247c1338d7ed5bb"
-metafile = true
-
-[[files]]
-file = "mods/better-advanced-tooltips.pw.toml"
 hash = "9009bd5cdcdbc6bc47a7fbb203844d9a551accdd796877bdba5233ac14bbd513"
 metafile = true
 
@@ -153,11 +108,6 @@ metafile = true
 [[files]]
 file = "mods/chiikawa.pw.toml"
 hash = "928913d9a184948d615df8a12ff0c445b05b2b17f253047384e3c9a37456a2b9"
-metafile = true
-
-[[files]]
-file = "mods/citadel-1-21-1-port.pw.toml"
-hash = "3a0f7208a7863c154b7dbc6418c4686a7e5956444d6f9b05d9a33b0393cbafef"
 metafile = true
 
 [[files]]
@@ -467,26 +417,6 @@ metafile = true
 
 [[files]]
 file = "mods/emi-loot.pw.toml"
-hash = "f9f021da4c34c562d7ee1217da6952efd59bcf86720ce575824ebc95f4740bf8"
-metafile = true
-
-[[files]]
-file = "mods/emi-ores.pw.toml"
-hash = "3afc4c67d0480ac0cb376d3a7562586c75eb52301410d7ee2321ada670dde1be"
-metafile = true
-
-[[files]]
-file = "mods/emi.pw.toml"
-hash = "026a6a970fae6b1e043ea846b775563160f8dc2592aaff42bc1b4a5056092cdf"
-metafile = true
-
-[[files]]
-file = "mods/ex-pattern-provider.pw.toml"
-hash = "44435af4af4a0c0a858f1461f6271381516e08ce4b1a830a41fcd77d3aa859ed"
-metafile = true
-
-[[files]]
-file = "mods/emi-loot.pw.toml"
 hash = "35758c0b3e04476d1ff8fb30a46d5beb2ad0634c062f753cfb02531c684c9134"
 metafile = true
 
@@ -508,11 +438,6 @@ metafile = true
 [[files]]
 file = "mods/explorers-compass.pw.toml"
 hash = "e206e53e79c196615bebfc9f5dfa943c11c1361e1c7dc4f8f952c86b95e0f0ca"
-metafile = true
-
-[[files]]
-file = "mods/farmers-cutting-regions-unexplored.pw.toml"
-hash = "94058325dbe4f6fbad3faeb93b9dc32085ce14e598f2ed493dde870f41d615f5"
 metafile = true
 
 [[files]]
@@ -567,11 +492,6 @@ metafile = true
 
 [[files]]
 file = "mods/glodium.pw.toml"
-hash = "9aafdd83668c1b903caf0245b0bf2de3bb743befaa78d39e74a95c9933d624ac"
-metafile = true
-
-[[files]]
-file = "mods/glodium.pw.toml"
 hash = "508bb0bc47b542a848e2831a594c0055baed8ff0f356e5326c1d67deecbb9afe"
 metafile = true
 
@@ -597,27 +517,12 @@ metafile = true
 
 [[files]]
 file = "mods/inventory-sorter.pw.toml"
-hash = "009f94b612891d97f68eb0b7276a1cb25399defff309277bf45fcbfe7fdb4621"
-metafile = true
-
-[[files]]
-file = "mods/inventory-sorter.pw.toml"
 hash = "01d2dc33988b6daf0fad9a63b7474832d3876455d1119d6c6e1dde9d203ad718"
 metafile = true
 
 [[files]]
 file = "mods/jade.pw.toml"
 hash = "6ef2674d6f390fcc1ecf8414743a3b456a808576226472c0cc2e0ebbba63c326"
-metafile = true
-
-[[files]]
-file = "mods/just-zoom.pw.toml"
-hash = "ee2ff99fa816b543d19a3973bbf9ab080d3c282d2a1424b6a71b29698ab85fe3"
-metafile = true
-
-[[files]]
-file = "mods/konkrete.pw.toml"
-hash = "926b2ede150c88dc66b22da5fc733026d97ab657a834fa63e76e07bb719ada26"
 metafile = true
 
 [[files]]
@@ -637,22 +542,12 @@ metafile = true
 
 [[files]]
 file = "mods/kubejs.pw.toml"
-hash = "031e809b62d4d70a66be3e68ab7deeffba17027bb785c83b95c6dcfd4a4e6a8d"
-metafile = true
-
-[[files]]
-file = "mods/kubejs.pw.toml"
 hash = "1557f094081b4050c331a065ee6ce2a64aeef5eaf3f682bce76c75ca7949be90"
 metafile = true
 
 [[files]]
 file = "mods/lootr.pw.toml"
 hash = "ff152357ebb175e8e8c58ecda4f9814d398c5668f3311b0ad6a4afcb1dc26d13"
-metafile = true
-
-[[files]]
-file = "mods/mega-cells.pw.toml"
-hash = "e551caa3f5272461a2c64b948499434fad21854f5edc6750ed9e432174d9d33f"
 metafile = true
 
 [[files]]
@@ -678,11 +573,6 @@ metafile = true
 [[files]]
 file = "mods/mouse-tweaks.pw.toml"
 hash = "2bdee19bd39b4bd411d7c858a7978ca9d2bdda41c1cf15920ea6be0014663f79"
-metafile = true
-
-[[files]]
-file = "mods/naturalist.pw.toml"
-hash = "3203dddb4424b7f55a499831dc5517886e0061fc2c9aa7aedb908e32eeb3357b"
 metafile = true
 
 [[files]]
@@ -722,11 +612,6 @@ metafile = true
 
 [[files]]
 file = "mods/prickle.pw.toml"
-hash = "73ff3ba8f3cd52d0d8d22835588b1727a10d38036d393f548cb3bf42251d2231"
-metafile = true
-
-[[files]]
-file = "mods/prickle.pw.toml"
 hash = "eab2f56ff9135b3b7253ea5a73deae2f887e2876f5f0432936044a6e926937b4"
 metafile = true
 
@@ -747,22 +632,12 @@ metafile = true
 
 [[files]]
 file = "mods/regions-unexplored.pw.toml"
-hash = "00e84b4720ba731bcabcc37f7cb8c5034d72abb2da2fc76765624cb14bb308cd"
-metafile = true
-
-[[files]]
-file = "mods/regions-unexplored.pw.toml"
 hash = "c0cbef163bb6f2183f6db52e30a6284679e37a517d8deeeb5b18a2fdd622750c"
 metafile = true
 
 [[files]]
 file = "mods/resourceful-lib.pw.toml"
 hash = "aa83553db30adc47f86010f6443340251323a62ee3f9415a0c4332cb6d502419"
-metafile = true
-
-[[files]]
-file = "mods/rhino.pw.toml"
-hash = "985a99f7465b68e43b98f3dbe1081b7113d957c7926a8caab163503528910f42"
 metafile = true
 
 [[files]]
@@ -868,4 +743,9 @@ metafile = true
 [[files]]
 file = "mods/waystones-sable.pw.toml"
 hash = "74857190f65f50d31664af2113fb3b0a0e87fc17e7295c8006ea356d1d6112f9"
+metafile = true
+
+[[files]]
+file = "mods/waystones.pw.toml"
+hash = "b2af637f4198d9bfee97e9b3b3ee298ac9b5d25d656188c698489d0d56f716f5"
 metafile = true
