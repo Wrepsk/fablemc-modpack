@@ -201,11 +201,6 @@ hash = "9009bd5cdcdbc6bc47a7fbb203844d9a551accdd796877bdba5233ac14bbd513"
 metafile = true
 
 [[files]]
-file = "mods/better-combat-by-daedelus.pw.toml"
-hash = "f75f946469a16f1640622c2bdecbd8a6dafa0876bf7f1000332abd1328e15ef5"
-metafile = true
-
-[[files]]
 file = "mods/better-library.pw.toml"
 hash = "213568b614f351221804470e1d3a9f0be6cd4e4c1bbbbc865d9730e36a22efa3"
 metafile = true
@@ -848,11 +843,6 @@ metafile = true
 [[files]]
 file = "mods/edivadlib.pw.toml"
 hash = "e2271f01117b2e3469832199b0830aacd678be821b4a4121fadd1805e0256195"
-metafile = true
-
-[[files]]
-file = "mods/emf-compat-better-combat.pw.toml"
-hash = "19e1810a6253acfd14bbfa72ce9cfee46c3e1fe7c3f8ff9f56a6b11baf1fc3b8"
 metafile = true
 
 [[files]]
