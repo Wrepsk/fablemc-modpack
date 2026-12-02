@@ -1,0 +1,13 @@
+name = "Fairy Lights (Fabric)"
+filename = "fairylights-neoforge-1.21.1-1.2.3.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "08ed4551de4c3228386b97ccbd1e58828eab5c38"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 8495118
+project-id = 1510773

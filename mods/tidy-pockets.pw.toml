@@ -1,0 +1,13 @@
+name = "Tidy Pockets"
+filename = "tidypockets-1.3.0-1.21.1-neoforge.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "e86f221988a1517686aed8e77b89655f37e3965a"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 9964495
+project-id = 1709849

@@ -1,0 +1,13 @@
+name = "Cute Companions: Ducks"
+filename = "cute_companions_ducks-0.0.3-neoforge-1.21.1.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "b208ff515391358b8c923e121569f906a0fb0c6a"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 8410214
+project-id = 1168110

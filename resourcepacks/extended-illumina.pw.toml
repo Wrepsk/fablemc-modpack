@@ -1,0 +1,13 @@
+name = "Extended illumina (3D lantern and torch)"
+filename = "§eExtended_Illumina_1.21x.zip"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "315b269e59023f5211ff6acd0a6461bb24010a34"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 6021451
+project-id = 380413

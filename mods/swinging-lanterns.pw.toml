@@ -1,0 +1,13 @@
+name = "Swinging Lanterns"
+filename = "swinginglanterns-neoforge-1.21.1-2.1.1.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "dbb6e12103a2b0a0b77b21abe61e0055eabd1995"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 9683608
+project-id = 1477733

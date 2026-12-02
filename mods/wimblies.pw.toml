@@ -1,0 +1,13 @@
+name = "wimblies"
+filename = "wimblies-1.0.2+neoforge-mc1.21.1.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "7087f116338cf1d56ce18e5865d34c8b883c65ba"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 9273960
+project-id = 1736140

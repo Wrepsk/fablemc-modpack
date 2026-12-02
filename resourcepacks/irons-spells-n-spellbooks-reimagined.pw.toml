@@ -1,0 +1,13 @@
+name = "Iron's Spells 'n Spellbooks Reimagined"
+filename = "ISS Reimagined v1.7.4 for NeoForge.zip"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "9afdef3c0998bcb0f06e243f02c1b88245ae7e58"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 8004639
+project-id = 1212766

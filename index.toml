@@ -161,6 +161,11 @@ hash = "9aee12cd43dcf471f23d1dc7da556fbaadf3831fe6f699925a9d79915376b6a9"
 metafile = true
 
 [[files]]
+file = "mods/beautify-decorate.pw.toml"
+hash = "54f70c24912210d007d2640268704364c1464fec1fc11172c5a1c7cf62ffb609"
+metafile = true
+
+[[files]]
 file = "mods/bellsandwhistles.pw.toml"
 hash = "84fd12a30b0fecc1df5c03b6ec1bcbd6263211e65e17f24075a54773af6bfaff"
 metafile = true
@@ -183,6 +188,11 @@ metafile = true
 [[files]]
 file = "mods/better-library.pw.toml"
 hash = "213568b614f351221804470e1d3a9f0be6cd4e4c1bbbbc865d9730e36a22efa3"
+metafile = true
+
+[[files]]
+file = "mods/better-ping-display.pw.toml"
+hash = "c2fd5f53d8ee32c2f7a69959bf4fed00ac7e5ab3568b2bcf5c970a9b3b66969a"
 metafile = true
 
 [[files]]
@@ -278,6 +288,16 @@ metafile = true
 [[files]]
 file = "mods/chipped.pw.toml"
 hash = "3024466ae43de66612dc5ec4cfe5b3a273f71cee29fc6940308798a817d561b6"
+metafile = true
+
+[[files]]
+file = "mods/chisel-reborn.pw.toml"
+hash = "6266716a1098ed2a27b392ebcd45a5cc163733045ed86308b8eecb5978093674"
+metafile = true
+
+[[files]]
+file = "mods/choicetheorems-overhauled-village.pw.toml"
+hash = "f57e49c9f51ad7cc781f912f27c59a8d8cb165088c67ae832c87b40344d76445"
 metafile = true
 
 [[files]]
@@ -761,6 +781,11 @@ hash = "f4a74eca4d76cbe003e7fd3832ae57a390177813dfb01f30944a2feed97d6bcf"
 metafile = true
 
 [[files]]
+file = "mods/cryonicconfig.pw.toml"
+hash = "4bd3667f570f82fb1480f173ffb6259876f4620de3a085fb8d7a442d214c5b51"
+metafile = true
+
+[[files]]
 file = "mods/cupboard.pw.toml"
 hash = "55f8f5c6152e6c0ceb79d38ca741910665754d1ce0755234b09318923e586e43"
 metafile = true
@@ -768,6 +793,16 @@ metafile = true
 [[files]]
 file = "mods/curios.pw.toml"
 hash = "c2121765fa3c0ec67eb205911cddd28db3ab08ad1c5d55336a9fd7b4fa88b626"
+metafile = true
+
+[[files]]
+file = "mods/cute-companions-ducks.pw.toml"
+hash = "812ee6a8c9295166e207f2d1eec22fe8fab8e9471217364987c973cbaa55acb4"
+metafile = true
+
+[[files]]
+file = "mods/dimstorage.pw.toml"
+hash = "d45218518bb5839d85e9d07673df031847030c1d4b683a163e63d36263ca3591"
 metafile = true
 
 [[files]]
@@ -788,6 +823,11 @@ metafile = true
 [[files]]
 file = "mods/easy-villagers.pw.toml"
 hash = "6c96305eaaddf8bb13c9454b7291ee884ebfef4c4b83649a5b99aa7fe1bd95d5"
+metafile = true
+
+[[files]]
+file = "mods/edivadlib.pw.toml"
+hash = "e2271f01117b2e3469832199b0830aacd678be821b4a4121fadd1805e0256195"
 metafile = true
 
 [[files]]
@@ -866,6 +906,16 @@ hash = "2acfb5ef4452508a69d1e1054fb318ce6df1f16afbbca396b8dc3199b4ba9ac6"
 metafile = true
 
 [[files]]
+file = "mods/factory-blocks.pw.toml"
+hash = "f8890e55be67dddba9789c5913e934ae06c2f0c3af83c231916c0ef305a16ff5"
+metafile = true
+
+[[files]]
+file = "mods/fairy-lights-fabric.pw.toml"
+hash = "cf5da8dfed721108d4c5feaf43c49ecbe3b9ae482448f33288199f6e792118ed"
+metafile = true
+
+[[files]]
 file = "mods/falling-leaves-forge.pw.toml"
 hash = "8b409b709d6ff820b65c57e23c72554dbea4aadc52df3adabc5ff502f6d0daf4"
 metafile = true
@@ -886,8 +936,23 @@ hash = "ee45eda5e08377ce522fff055e828e2fff44c397da9f1072a968de6195a6e54d"
 metafile = true
 
 [[files]]
+file = "mods/fast-paintings.pw.toml"
+hash = "fd62d3616c3e5b0bc4d4c4ec890258bda511f5da662064794d92f0e94f6aaa7f"
+metafile = true
+
+[[files]]
+file = "mods/fastboot.pw.toml"
+hash = "ee1fe878e4633a949efd3dd2fe99fba52e8c33cbe83feb4cbe878fbad24e2566"
+metafile = true
+
+[[files]]
 file = "mods/fastfurnace.pw.toml"
 hash = "4f7c443c70a28284bfb40e613c835167c9c71f2db257714275041f16e280b6d9"
+metafile = true
+
+[[files]]
+file = "mods/fastsuite.pw.toml"
+hash = "83e60a73e109258def123fbcab5cf606857f36feca621a4c40c9d7c10b285bca"
 metafile = true
 
 [[files]]
@@ -1101,6 +1166,11 @@ hash = "0b38533a5ce115184068d015e209cbe614062fd4c38e684c5f9dad91d4bfaf7d"
 metafile = true
 
 [[files]]
+file = "mods/jump-over-fences-forge.pw.toml"
+hash = "33c677f35f4d1f87cdf68b2d89372d5d6d608dd85291313637221a71bd2faa0e"
+metafile = true
+
+[[files]]
 file = "mods/just-zoom.pw.toml"
 hash = "c410f9944521f0ce90341eaa958c00ee6d396d68729b91248f6cf39d868eedfe"
 metafile = true
@@ -1198,6 +1268,31 @@ metafile = true
 [[files]]
 file = "mods/lithostitched.pw.toml"
 hash = "93f98a3019a5ce1bda97af2c3e937aaa2adbe4e4dce46e74b130d32cbfdc80a2"
+metafile = true
+
+[[files]]
+file = "mods/login-protection.pw.toml"
+hash = "20658323180e3c5a731eb810f2694d53803205dd8f90c162e4c980e7e3b630af"
+metafile = true
+
+[[files]]
+file = "mods/loot-integrations-cataclysm.pw.toml"
+hash = "b66363bc8af99fdca57b3ad7446e346cac6258e462d495327889fae99730fdaa"
+metafile = true
+
+[[files]]
+file = "mods/loot-integrations-choicetheorems-overhauled.pw.toml"
+hash = "8a73aa3c594e5dbdfde6d7aa9cda49ab81af358df6f218c8667c9916398e98b4"
+metafile = true
+
+[[files]]
+file = "mods/loot-integrations-structory-towers.pw.toml"
+hash = "3aa9c3eaaa497c0d4fb758996f29478147e7770344209193fdf4713362b8af2a"
+metafile = true
+
+[[files]]
+file = "mods/loot-integrations-towns-and-towers.pw.toml"
+hash = "99bad633125650adba8f066c4c7c8b06fd3782b5fca686e44039b03bd6aa1d2c"
 metafile = true
 
 [[files]]
@@ -1411,6 +1506,11 @@ hash = "2e2af1cc71b69b26ae87bcb78d75fb0186d690ee1b85d8d4586eec112aa51b66"
 metafile = true
 
 [[files]]
+file = "mods/polymorphic-energistics.pw.toml"
+hash = "330eae6dd751b70d4761f5fb556bc476f693549f3eb42ff7f441e1cd5bfe3cfb"
+metafile = true
+
+[[files]]
 file = "mods/powah-rearchitected.pw.toml"
 hash = "a6f8726db6be3d6efc3a3561166db9d30d48dc2feef5e5d7e0ecbff86b3a2f82"
 metafile = true
@@ -1433,6 +1533,11 @@ metafile = true
 [[files]]
 file = "mods/productive-metalworks.pw.toml"
 hash = "694d12649998576224bbaa1b13939e1fd6e099320d73a0c5304e442f3c037652"
+metafile = true
+
+[[files]]
+file = "mods/punchy-moves.pw.toml"
+hash = "c6488773f4462a7561e3fac57a7cc51b0fb2a5312f94fbcaee13e44865410997"
 metafile = true
 
 [[files]]
@@ -1686,6 +1791,11 @@ hash = "1abdfae688c5ce30ef75d100330270a5ad1f3f8b09a6a1d9797fc43f7b8bc0f5"
 metafile = true
 
 [[files]]
+file = "mods/swinging-lanterns.pw.toml"
+hash = "61ebb28ab5f5cf79b9ba5e94ec1fcb8af20c5f195a5f1e58b65f7c8f7f851695"
+metafile = true
+
+[[files]]
 file = "mods/terrablender-neoforge.pw.toml"
 hash = "d77e4dc337b6090358c1ef01b0f99a8357e5279443e0e23e511de1be865c01c9"
 metafile = true
@@ -1706,8 +1816,18 @@ hash = "3f5f5a5b8b4d86ca506ae95057bd89f71d6315bbbe6043f7c6faf71547ec33d1"
 metafile = true
 
 [[files]]
+file = "mods/tidy-pockets.pw.toml"
+hash = "ee6e1bab4d441dd3d9ab24ad5d89377c53bc25c5aca9517dfa8bd40bbe529f29"
+metafile = true
+
+[[files]]
 file = "mods/titanium.pw.toml"
 hash = "fdf9bff65f31ef5756146b0043bddca021e62fa973e1db1d4e2b722d2e8c4b68"
+metafile = true
+
+[[files]]
+file = "mods/toms-peripherals.pw.toml"
+hash = "5cfe1c2e3765904af94d02c403a6ddce1f59354adb25aa7267af681ead5798b1"
 metafile = true
 
 [[files]]
@@ -1733,6 +1853,11 @@ metafile = true
 [[files]]
 file = "mods/towns-and-towers.pw.toml"
 hash = "318b2826182182ff4acd58ffe985c58fe2b403941ec36f41303217bed275feea"
+metafile = true
+
+[[files]]
+file = "mods/travelers-lantern.pw.toml"
+hash = "776b7ae3a8752441baa0907fd2a530e24eec454f92d544dcb999af36cf1f36b8"
 metafile = true
 
 [[files]]
@@ -1766,6 +1891,11 @@ hash = "98b1978fa5672815d9e941ecc1cc0702ba32da238fd9c98f61a67ed818d943e8"
 metafile = true
 
 [[files]]
+file = "mods/waystones-teleport-pets.pw.toml"
+hash = "fa4292f4eb02dd86e6ee61ac0d973773eb760766aa8e6ee7cb14629fce8444fa"
+metafile = true
+
+[[files]]
 file = "mods/waystones.pw.toml"
 hash = "b2af637f4198d9bfee97e9b3b3ee298ac9b5d25d656188c698489d0d56f716f5"
 metafile = true
@@ -1778,6 +1908,11 @@ metafile = true
 [[files]]
 file = "mods/when-dungeons-arise.pw.toml"
 hash = "666de5e89e4537b9b758d642952efbd67c25d9d3a88a6ebd481962508851d001"
+metafile = true
+
+[[files]]
+file = "mods/wimblies.pw.toml"
+hash = "9234262d0e380ba2b1132f0477f18a5bf1c71574024ba40e1c804a5659dbe4e7"
 metafile = true
 
 [[files]]
@@ -1881,11 +2016,31 @@ hash = "cfb7ce4c2b00cedd2e61f7d345b824d6bcc1471021668d2319ee2e4079108639"
 metafile = true
 
 [[files]]
+file = "mods/zfastnoise.pw.toml"
+hash = "4652700ee06b6435101176e2b633dfdddb46fc16cbdc376417e4e00ad26468f6"
+metafile = true
+
+[[files]]
+file = "resourcepacks/extended-illumina.pw.toml"
+hash = "9f13f4f9930f4d1fca768352acab6352b6c1bd5c7bf0de2320e4b5401036d8a6"
+metafile = true
+
+[[files]]
 file = "resourcepacks/fa-player-extension.pw.toml"
 hash = "fa1d7ba075806a4650ed488c13d5f0f8debfdb5b248edb0fc428ce2859baf728"
 metafile = true
 
 [[files]]
+file = "resourcepacks/fancy-beds.pw.toml"
+hash = "13ac503d2880f6ecca20d4cd4faa958b3ebcef12450f5cb9b81bf7b3178bd5db"
+metafile = true
+
+[[files]]
 file = "resourcepacks/fresh-animations.pw.toml"
 hash = "2cd84eba61c3b2114bb6566a94eee20406d5e9fc4a57ef8d0e4b7fad11f25c24"
+metafile = true
+
+[[files]]
+file = "resourcepacks/irons-spells-n-spellbooks-reimagined.pw.toml"
+hash = "340dcf8a8e604e85920e4b3b81014533fa2bb689f27d22b109e1dabf0aa0d278"
 metafile = true
