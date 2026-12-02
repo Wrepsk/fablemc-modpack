@@ -61,6 +61,11 @@ hash = "6d87dd5fc4ef39953e7cf437a0ae0ddc929bd9cb98dd81fd97ed82ed9924a6c3"
 metafile = true
 
 [[files]]
+file = "mods/another-furniture.pw.toml"
+hash = "ef3367cda8d69ad8e3732bfd4bb6ba437017fda1e2697ce9717bee2055b41234"
+metafile = true
+
+[[files]]
 file = "mods/appleskin.pw.toml"
 hash = "808ece20b2094c8ce0178e38661cc4d66b78d81bfe16f160ce3d95003031c6cd"
 metafile = true
@@ -123,6 +128,11 @@ metafile = true
 [[files]]
 file = "mods/atlas-api.pw.toml"
 hash = "8c6d5170ca4f3e42a3ff45ec2891a24fef98ab136f3e427fc34af23564d9e7dc"
+metafile = true
+
+[[files]]
+file = "mods/atmospherics.pw.toml"
+hash = "95b3943d881a38056cdfd59f208584f96f9de8cab9dc1412daa5edaa3db35071"
 metafile = true
 
 [[files]]
@@ -338,6 +348,16 @@ metafile = true
 [[files]]
 file = "mods/corpse.pw.toml"
 hash = "40fc9e871f9d9b2d327ca708a4881b682ca5fa1b9cfea53e2f67478b64783609"
+metafile = true
+
+[[files]]
+file = "mods/cosy-critters.pw.toml"
+hash = "2291345e5998b13ef6fb0c465c420c28e603d9c374bc6c2c8d93672e91b97f20"
+metafile = true
+
+[[files]]
+file = "mods/crafting-on-a-stick.pw.toml"
+hash = "9e1fd510d8a87878dd151638ca19474493c814e3576ad3900006b265c28a02df"
 metafile = true
 
 [[files]]
@@ -756,6 +776,16 @@ hash = "9eec5b5bafbde3ff0f9988046a93e92da987c0a1846cef9aa6bf3028e0c1464c"
 metafile = true
 
 [[files]]
+file = "mods/dis-enchanting-table.pw.toml"
+hash = "a35abc9918ab470587cb18f05a37918a921ec0ae59f1c256ebec3c20d819904e"
+metafile = true
+
+[[files]]
+file = "mods/domum-ornamentum.pw.toml"
+hash = "aad33740ad909e25fb947cf20a6e7547ff000678061478caa8cc1fa8946d2a68"
+metafile = true
+
+[[files]]
 file = "mods/dungeon-and-taverns.pw.toml"
 hash = "042ff6bd1253a58e93d7ee172a2d565b0c8dedb1b88d0cb5ff7d2c9e73a04141"
 metafile = true
@@ -798,6 +828,11 @@ metafile = true
 [[files]]
 file = "mods/enchantment-descriptions.pw.toml"
 hash = "f9e6dd1d85322833d9d3440446e569340ef52e23a5ce2149ddedec1c49b24efc"
+metafile = true
+
+[[files]]
+file = "mods/entangled.pw.toml"
+hash = "019d7c110e2fcf7c908d4f58c7abd29ac2adbd20631fa63d77cb35d8dd6c2a45"
 metafile = true
 
 [[files]]
@@ -853,6 +888,11 @@ metafile = true
 [[files]]
 file = "mods/farmers-delight.pw.toml"
 hash = "d9ed9ac8e0db9db29078dafa22bc2d86ac702f10863ae7cb1d5245111c5ea17b"
+metafile = true
+
+[[files]]
+file = "mods/farsight.pw.toml"
+hash = "ee45eda5e08377ce522fff055e828e2fff44c397da9f1072a968de6195a6e54d"
 metafile = true
 
 [[files]]
@@ -1013,6 +1053,11 @@ metafile = true
 [[files]]
 file = "mods/irons-spells-n-spellbooks.pw.toml"
 hash = "8c586053dc2be56d21d52aa9c8c7b33bdf17b5e3f65216a6f18be258d06d7944"
+metafile = true
+
+[[files]]
+file = "mods/item-collectors.pw.toml"
+hash = "39204787792da3c753c868898f8354d4aa8c73897cda78c178af1d9b2e073abb"
 metafile = true
 
 [[files]]
@@ -1191,6 +1236,11 @@ hash = "85b0bb55b80d196b879fe6755cd7cc509f6ecd5706bb25acd43826da5335dd57"
 metafile = true
 
 [[files]]
+file = "mods/mc2-interactive-foliage.pw.toml"
+hash = "10a619eda155a68347027dc266e893876973091c3d7eff1716fc4aa2b2a8388f"
+metafile = true
+
+[[files]]
 file = "mods/mega-cells.pw.toml"
 hash = "fd74a56d5617fdac3a3f4d1d3d426867641334f567456be10f63dac8a03d3b54"
 metafile = true
@@ -1233,6 +1283,11 @@ metafile = true
 [[files]]
 file = "mods/modular-routers.pw.toml"
 hash = "ad352efffdd37b46fc9f0f696098c20bce9afb472eb698bb525e29e6fe2b085b"
+metafile = true
+
+[[files]]
+file = "mods/monolib.pw.toml"
+hash = "9a330e2a5586a3aa8b5532b92f81fe40ae86a586a2c5110edf577901a4a359ad"
 metafile = true
 
 [[files]]
@@ -1601,6 +1656,11 @@ hash = "27de993750a4553ecc08b62f88f79ac476f11d934167ce74ca1201a0c87bbf23"
 metafile = true
 
 [[files]]
+file = "mods/sway.pw.toml"
+hash = "1abdfae688c5ce30ef75d100330270a5ad1f3f8b09a6a1d9797fc43f7b8bc0f5"
+metafile = true
+
+[[files]]
 file = "mods/terrablender-neoforge.pw.toml"
 hash = "d77e4dc337b6090358c1ef01b0f99a8357e5279443e0e23e511de1be865c01c9"
 metafile = true
@@ -1718,6 +1778,11 @@ metafile = true
 [[files]]
 file = "mods/yacl.pw.toml"
 hash = "492daa3391b6079b541685db276007b286774bab3b9881505127b7aef6b3f16c"
+metafile = true
+
+[[files]]
+file = "mods/yung-structures-addon-for-loot-integrations.pw.toml"
+hash = "c55a7700633fe3bf1e490aad3166bad5381902822ad8bc86c74663603698e036"
 metafile = true
 
 [[files]]

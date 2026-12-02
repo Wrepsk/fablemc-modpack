@@ -1,0 +1,13 @@
+name = "Interactive Foliage"
+filename = "mc2_interactivefoliage-2.2.1-neoforge+1.21.1.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "1e70903ffe380bf864a9811a5e4d4acd76994759"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 9260830
+project-id = 1560873
