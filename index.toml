@@ -1431,11 +1431,6 @@ hash = "78cf82fda4c8a7ea9556cf4481b43f38762151bcac0a09fd412f82d5f0883cc7"
 metafile = true
 
 [[files]]
-file = "mods/not-enough-animations.pw.toml"
-hash = "15a416bd94c832989f0341b93fc88fb3947285c954c767c4c4f9952e33659ccb"
-metafile = true
-
-[[files]]
 file = "mods/notenoughrecipebook.pw.toml"
 hash = "4d4b3476c2f5770aeb002a5f87a9a59f7655fff4d4e300eed4cbbd9e39b755bd"
 metafile = true
@@ -2023,11 +2018,6 @@ metafile = true
 [[files]]
 file = "resourcepacks/extended-illumina.pw.toml"
 hash = "9f13f4f9930f4d1fca768352acab6352b6c1bd5c7bf0de2320e4b5401036d8a6"
-metafile = true
-
-[[files]]
-file = "resourcepacks/fa-player-extension.pw.toml"
-hash = "fa1d7ba075806a4650ed488c13d5f0f8debfdb5b248edb0fc428ce2859baf728"
 metafile = true
 
 [[files]]
