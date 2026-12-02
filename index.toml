@@ -6,6 +6,11 @@ hash = "1ba18ca7f29d6dbb819d58e272cf44044bc5d63532032f3c48bdf785ab800848"
 metafile = true
 
 [[files]]
+file = "mods/advanced-peripherals.pw.toml"
+hash = "8ad9e191313985caddeb6716f795ada61cb0a509ba92a5d23c3ce80256bb05a5"
+metafile = true
+
+[[files]]
 file = "mods/advancedae.pw.toml"
 hash = "361a6afe298a1a3265be267647ce95ae1743306a9b9e416c71887ca33ea14838"
 metafile = true
@@ -23,6 +28,11 @@ metafile = true
 [[files]]
 file = "mods/ae2-universal-press.pw.toml"
 hash = "2e1353ec6781210df5f8857a05587218c9b49049630ba965f6534bd4c77fb4a2"
+metafile = true
+
+[[files]]
+file = "mods/aeinfinitybooster.pw.toml"
+hash = "574dae04638576c574fd3c571258defd7600c9a3b8a37bfa62de1b454aefe70c"
 metafile = true
 
 [[files]]
@@ -58,6 +68,11 @@ metafile = true
 [[files]]
 file = "mods/amendments.pw.toml"
 hash = "6d87dd5fc4ef39953e7cf437a0ae0ddc929bd9cb98dd81fd97ed82ed9924a6c3"
+metafile = true
+
+[[files]]
+file = "mods/animal-feeding-trough.pw.toml"
+hash = "0fb40dd1f87cbafd29e4554bbe4e6fa5c22786a725ae93d8e146816de1a1bbfc"
 metafile = true
 
 [[files]]
@@ -108,6 +123,11 @@ metafile = true
 [[files]]
 file = "mods/ars-nouveau.pw.toml"
 hash = "9e488ed9c3c342d69f985178c7a88c7f91468d2d9c67b10a2b24263f3fab05a7"
+metafile = true
+
+[[files]]
+file = "mods/ars-polymorphia.pw.toml"
+hash = "78b1dc697886c13a6c277550d91791ec79fb4a375d99eeb259c571633f50a8c5"
 metafile = true
 
 [[files]]
@@ -2023,6 +2043,11 @@ metafile = true
 [[files]]
 file = "resourcepacks/fancy-beds.pw.toml"
 hash = "13ac503d2880f6ecca20d4cd4faa958b3ebcef12450f5cb9b81bf7b3178bd5db"
+metafile = true
+
+[[files]]
+file = "resourcepacks/fluid-foolish.pw.toml"
+hash = "193dc1f1a904c02de3e74d9d8a17cc3524563c7e19fc57e0c3d05ceaa4489085"
 metafile = true
 
 [[files]]
