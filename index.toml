@@ -1006,6 +1006,11 @@ hash = "b308dfacb39de2e41e90ea4e5489d0075b60ed0e3f2a7d4e5d57ea8343db9a57"
 metafile = true
 
 [[files]]
+file = "mods/in-control.pw.toml"
+hash = "d24d01bc01bb095d47c905a778ebe27d14a568cd9e39e63a614b1223b33a7254"
+metafile = true
+
+[[files]]
 file = "mods/industrial-foregoing.pw.toml"
 hash = "ba23075f690dafeee159499714c2810736e37f362e509763fcf3a838027181d0"
 metafile = true
