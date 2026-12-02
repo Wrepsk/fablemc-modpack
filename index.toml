@@ -54,11 +54,11 @@ hash = "03adb87085d5609cafb7f11b10aac31443dce44b3343c6e96a3ccf401e19a930"
 
 [[files]]
 file = "kubejs/server_scripts/mods/Energizing.js"
-hash = "259153e8a8aa2b3c854994f4b55f49db04ab1a949e44e74b753c89e0d4c78bd3"
+hash = "21a1b00a7ee6c5ace91f3ffe346eedee5459f6512abdcba07c901581e979f664"
 
 [[files]]
 file = "kubejs/server_scripts/mods/Extractor.js"
-hash = "9a235ab8719d8f16cd83f1b38e0044660230aec4d00919b9cdd8ccb3c30cb2e7"
+hash = "529f0deb0a3789030313181550f31162ba012f7fa727ab29dc026484f5ae0327"
 
 [[files]]
 file = "kubejs/server_scripts/mods/Recipes.js"
