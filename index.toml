@@ -816,6 +816,11 @@ hash = "e5c71564073063aa8cd45a512f719979939b4ac319370a9a223e2c1c4e846974"
 metafile = true
 
 [[files]]
+file = "mods/create-octo-arms.pw.toml"
+hash = "2385c4ef3ac2aa04e7a3ec1e6f63346149cc92eb68e4e839578fb90fd18f2e6a"
+metafile = true
+
+[[files]]
 file = "mods/create-optical.pw.toml"
 hash = "5bf8716ddc33271c900238653d5a37ecd46729b6d03f7925819e6dc18277c08e"
 metafile = true
