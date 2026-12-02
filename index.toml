@@ -49,6 +49,46 @@ file = "config/Mekanism/world.toml"
 hash = "e17bde03e5884c0eefa10aae05abc8b82f152055928e92eaace4f5dcce1906a5"
 
 [[files]]
+file = "config/adorablehamsterpets/announcements.json"
+hash = "ea55c225f8ecc54bd828cccb5c87ecab49598c21db59762bf4223b36d66b0d0b"
+
+[[files]]
+file = "config/adorablehamsterpets/items.toml"
+hash = "20ee9551425297eef90216dc95546b450685d32cfed4318474c3948130917fb4"
+
+[[files]]
+file = "config/adorablehamsterpets/links.cache.json"
+hash = "eaf6305d95d523301793a549973197f0d790621f6bc8d52cc3b54315d49c3d2e"
+
+[[files]]
+file = "config/adorablehamsterpets/main.toml"
+hash = "198e690179760e17c3848289d9d6cc91e8e2fe99e8c3a2156f54f45a679a8c97"
+
+[[files]]
+file = "config/adorablehamsterpets/manifest.cache.json"
+hash = "a31e90a7fd4d9ae18b731afb91d213b6540afd4fd7028e29e5a6f11753839256"
+
+[[files]]
+file = "config/adorablehamsterpets/perks.cache.json"
+hash = "dc089a7c5be0123db7e349725a46bbf7b58978f1aea269850d23b78d4f681987"
+
+[[files]]
+file = "config/adorablehamsterpets/root.toml"
+hash = "5b99fddfbf7bc18bcbf36515d2348d02f925300df0da4f07301cd6ec45233d7e"
+
+[[files]]
+file = "config/adorablehamsterpets/supporter_perks.toml"
+hash = "fd62cd8e457626effcd6029290667201e182b317b67dd12d9d58bfb902f25539"
+
+[[files]]
+file = "config/adorablehamsterpets/ui.toml"
+hash = "773c7d97beb045c3ed2d505cf32d4a7d5d2faf0e33476234bfa934a590e2d105"
+
+[[files]]
+file = "config/adorablehamsterpets/worldgen.toml"
+hash = "ba3531f51ce9e808ef0ca425a2032ef410053e48ef98e069c2e08315127cb7cf"
+
+[[files]]
 file = "config/defaultoptions/keybindings.txt"
 hash = "64503c7468d79f2fef4c02ae28424f9dfb43730446882b08d11de3378e6b33d0"
 
