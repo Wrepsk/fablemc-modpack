@@ -201,11 +201,6 @@ hash = "cf914684c4151076b726116a66f7bc81a6116655551bcce70a9e64e34e5aa308"
 metafile = true
 
 [[files]]
-file = "mods/born-in-configuration.pw.toml"
-hash = "1b38c40c7061a4aff0e2eda5924e84186a675d524a825bb7f656fe156745170f"
-metafile = true
-
-[[files]]
 file = "mods/botany-pots.pw.toml"
 hash = "f200a085681a40047222b701f6a52fc098b51702a2debd909d1789fac78a9c38"
 metafile = true
@@ -1608,11 +1603,6 @@ metafile = true
 [[files]]
 file = "mods/steam-n-rails-neoforge.pw.toml"
 hash = "a2681409a01e496281b21d383cb28043efc4425f7110d21dfd8b6362e258a817"
-metafile = true
-
-[[files]]
-file = "mods/stone-zone.pw.toml"
-hash = "24f9be3555f42260f1263223402e8c1cc53b2faab49edf8df5bbf5ccf6540d87"
 metafile = true
 
 [[files]]
