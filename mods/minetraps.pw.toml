@@ -1,0 +1,13 @@
+name = "MineTraps"
+filename = "MineTraps-1.21-(v.3.0.2).jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "2701d409e8395c977862333fafb5e2fdc995f5fd"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 6561254
+project-id = 311546

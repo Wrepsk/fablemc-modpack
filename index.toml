@@ -1416,6 +1416,11 @@ hash = "6bce72fcb1335577357919f9eab8f610b70af65a3571a625c37a02ee42141c56"
 metafile = true
 
 [[files]]
+file = "mods/minetraps.pw.toml"
+hash = "ab4919a9be63dccda48f92e05d434c11cfb7267e0d5bbbb4f5b8faa187610cb7"
+metafile = true
+
+[[files]]
 file = "mods/mob-grinding-utils.pw.toml"
 hash = "ed334bd8ff25757d72ac569a854f0a846b786d7704c2c36ebd95c00b97c7a6fe"
 metafile = true
