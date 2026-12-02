@@ -1,6 +1,18 @@
 hash-format = "sha256"
 
 [[files]]
+file = "kubejs/server_scripts/mods/Energizing.js"
+hash = "259153e8a8aa2b3c854994f4b55f49db04ab1a949e44e74b753c89e0d4c78bd3"
+
+[[files]]
+file = "kubejs/server_scripts/mods/Extractor.js"
+hash = "a0540d9573b6e2f233e45650223886bcaa38960ddf6a38fbe1efd69ac6fb3ae7"
+
+[[files]]
+file = "kubejs/server_scripts/mods/Recipes.js"
+hash = "8b83bf40ac5b7acc007b3456baa9e55023da377f182621936ef205c1e339793e"
+
+[[files]]
 file = "mods/adorable-hamster-pets.pw.toml"
 hash = "1ba18ca7f29d6dbb819d58e272cf44044bc5d63532032f3c48bdf785ab800848"
 metafile = true
