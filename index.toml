@@ -201,11 +201,6 @@ hash = "cf914684c4151076b726116a66f7bc81a6116655551bcce70a9e64e34e5aa308"
 metafile = true
 
 [[files]]
-file = "mods/born-in-chaos.pw.toml"
-hash = "4a7d85fc2f67432dad21dd3b316a557ff73d1b4992a54cc1e0877d2ae0c8207a"
-metafile = true
-
-[[files]]
 file = "mods/born-in-configuration.pw.toml"
 hash = "1b38c40c7061a4aff0e2eda5924e84186a675d524a825bb7f656fe156745170f"
 metafile = true
@@ -781,11 +776,6 @@ hash = "a35abc9918ab470587cb18f05a37918a921ec0ae59f1c256ebec3c20d819904e"
 metafile = true
 
 [[files]]
-file = "mods/domum-ornamentum.pw.toml"
-hash = "aad33740ad909e25fb947cf20a6e7547ff000678061478caa8cc1fa8946d2a68"
-metafile = true
-
-[[files]]
 file = "mods/dungeon-and-taverns.pw.toml"
 hash = "042ff6bd1253a58e93d7ee172a2d565b0c8dedb1b88d0cb5ff7d2c9e73a04141"
 metafile = true
@@ -853,11 +843,6 @@ metafile = true
 [[files]]
 file = "mods/epherolib.pw.toml"
 hash = "bb3972a97a3915f202ce571fc7b943b2055119a0d70404424505e4dbc811958c"
-metafile = true
-
-[[files]]
-file = "mods/every-compat.pw.toml"
-hash = "68c1a96037d6ba8b63564a1457d17bc55d2d5ff93807d41ebb590f47e4c2a3bf"
 metafile = true
 
 [[files]]
