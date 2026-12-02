@@ -1,12 +1,64 @@
 hash-format = "sha256"
 
 [[files]]
+file = "config/Mekanism/client.toml"
+hash = "fa311a5086b0cc91ad4ddd1a13d39d841675e9294c70d8366e88526520d276e9"
+
+[[files]]
+file = "config/Mekanism/common.toml"
+hash = "41850b5f863ea3463cbaf2c194849c18f25971c548bb7ab469f16a3f07e63929"
+
+[[files]]
+file = "config/Mekanism/gear.toml"
+hash = "87c1277f6d6482fe60deea64e73b3de019c65c7b4b7d0ef08c79f0ab3db95173"
+
+[[files]]
+file = "config/Mekanism/general.toml"
+hash = "6a49a2810766c272012bf72aa298364b09a963d3d613515f3a591f3d103ed95d"
+
+[[files]]
+file = "config/Mekanism/generator-storage.toml"
+hash = "cffe68411b03dd9a454f7bac2dda8a5c71a9243a02c75056d58dd0014a07ebe2"
+
+[[files]]
+file = "config/Mekanism/generators-gear.toml"
+hash = "a1cabe21624e576f52a5586c0940ebab86b5301ba5f2b318dbc4e353206e58e6"
+
+[[files]]
+file = "config/Mekanism/generators.toml"
+hash = "047feff0eb690392487a3e36adaced8849d50f3d5695deb87d8d1cfdf792a144"
+
+[[files]]
+file = "config/Mekanism/machine-storage.toml"
+hash = "029c07fbceff23b8545519a46d192f40cb18d28feea5fc91544e8f6e3e934420"
+
+[[files]]
+file = "config/Mekanism/machine-usage.toml"
+hash = "ecf9f2597282ab1c1287122de664f85eb54b6dcc611c17e70732871f8a9ba35c"
+
+[[files]]
+file = "config/Mekanism/startup.toml"
+hash = "4b1cf299c46ac8b9fb77ba9e8fe79d5594652ab4224f21b4ffc355ba1ade9b08"
+
+[[files]]
+file = "config/Mekanism/tiers.toml"
+hash = "06c76a1a1e2a70d4f56dc3dd9a3d26057ce9f4e64a7cdadf1712e05e5a2c4165"
+
+[[files]]
+file = "config/Mekanism/world.toml"
+hash = "a56ac870a271b2bb6bb5cc2820694f7d257ff34ba887eeff34aba9b38d931b94"
+
+[[files]]
+file = "config/immersiveengineering-server.toml"
+hash = "03adb87085d5609cafb7f11b10aac31443dce44b3343c6e96a3ccf401e19a930"
+
+[[files]]
 file = "kubejs/server_scripts/mods/Energizing.js"
 hash = "259153e8a8aa2b3c854994f4b55f49db04ab1a949e44e74b753c89e0d4c78bd3"
 
 [[files]]
 file = "kubejs/server_scripts/mods/Extractor.js"
-hash = "a0540d9573b6e2f233e45650223886bcaa38960ddf6a38fbe1efd69ac6fb3ae7"
+hash = "9a235ab8719d8f16cd83f1b38e0044660230aec4d00919b9cdd8ccb3c30cb2e7"
 
 [[files]]
 file = "kubejs/server_scripts/mods/Recipes.js"

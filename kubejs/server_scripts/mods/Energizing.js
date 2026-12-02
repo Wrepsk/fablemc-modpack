@@ -8,16 +8,7 @@ ServerEvents.tags('item', allthemods => {
 
 ServerEvents.recipes(allthemods => {
     //Blaze Powder
-    allthemods.shaped('kubejs:blaze_powder_block', [
-        'SSS',
-        'SSS',
-        'SSS'
-    ], {
-        S: 'minecraft:blaze_powder'
-    })
-    allthemods.shapeless('9x minecraft:blaze_powder', [ // arg 1: output
-        'kubejs:blaze_powder_block'
-    ])
+
     //Blaze Block
     // allthemods.shaped('kubejs:blaze_block', [
     //     'SSS',
