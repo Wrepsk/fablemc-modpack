@@ -113,6 +113,16 @@ hash = "e26ee7787a69507f2f2bc797dead4129b7319b8896867fefb514d01f40044b56"
 metafile = true
 
 [[files]]
+file = "mods/applied-flux.pw.toml"
+hash = "4eec5a35dee05e1ac304c4dd9d40c4063c611ac4b4d4fc81a9b362ce44fb69fb"
+metafile = true
+
+[[files]]
+file = "mods/applied-mekanistics.pw.toml"
+hash = "f15037bbd326999cb63b1267628f64c29ca3df1650c2276e492cb5ff88fbed7e"
+metafile = true
+
+[[files]]
 file = "mods/aquamirae.pw.toml"
 hash = "59f9ea64b87d219b3a3b75b1622cbe5eaa13748b8c657a40d38c0622e1c55e2c"
 metafile = true
