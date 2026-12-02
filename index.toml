@@ -97,8 +97,36 @@ file = "config/defaultoptions/options.txt"
 hash = "4faa7cbbb0fdcd929943d65a10399e18a938f0e26f4afd9ae5cd934ed1c29104"
 
 [[files]]
+file = "config/entityculling.json"
+hash = "0af000db9ad9ce106d1afd6ec17c49e1da4a93de929a86f07f077ecec5d6a2c2"
+
+[[files]]
 file = "config/immersiveengineering-server.toml"
 hash = "262ce4ddbbf0da9c6192036c07baf905229ef39a629b74dc548b46deafaf19ed"
+
+[[files]]
+file = "config/obscuria/aquamirae-client.toml"
+hash = "052a7c7dcd2003c1eaf95b5750199584897fdd5e7c1f3d544e44e0bfe26778be"
+
+[[files]]
+file = "config/obscuria/aquamirae-common.toml"
+hash = "ed40efcb9a9d9bc8034240866af2f7c8deade130e6fabbee0ddc6cb7dd35b049"
+
+[[files]]
+file = "config/obscuria/aquamirae-early.json"
+hash = "48d7cb1ed8ff2224a17840d28c3ebddc47bd355d46df2ef1eba7778cfffcc125"
+
+[[files]]
+file = "config/obscuria/cache/aquamirae-keepsakes.json"
+hash = "1be1a2361ff9cef42c36b3c13f596110bf443552e080903ef3058401bbd66815"
+
+[[files]]
+file = "config/tidypockets.json"
+hash = "39c242c4bfbff2fefa64e7cd9fa7a7dd48627ae5cb7904688813c3218901e5e6"
+
+[[files]]
+file = "config/waystones-common.toml"
+hash = "73162b22f7637b247e31f06df94dc1ec23a8ea3c1f50e13a1cc13398892181e6"
 
 [[files]]
 file = "kubejs/server_scripts/mods/Energizing.js"
