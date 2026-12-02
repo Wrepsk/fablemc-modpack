@@ -841,6 +841,11 @@ hash = "042ff6bd1253a58e93d7ee172a2d565b0c8dedb1b88d0cb5ff7d2c9e73a04141"
 metafile = true
 
 [[files]]
+file = "mods/dungeon-crawl.pw.toml"
+hash = "9f6b261565c185ab137b1f4ceceec488e4d6d262b14ef3349c4a88afdac958ae"
+metafile = true
+
+[[files]]
 file = "mods/dynamic-village.pw.toml"
 hash = "bad3e7998631ff64f97352124df4c6e5cc4e337f2f14919c12dc052b46d80571"
 metafile = true
