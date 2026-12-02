@@ -49,8 +49,12 @@ file = "config/Mekanism/world.toml"
 hash = "e17bde03e5884c0eefa10aae05abc8b82f152055928e92eaace4f5dcce1906a5"
 
 [[files]]
+file = "config/defaultoptions/keybindings.txt"
+hash = "64503c7468d79f2fef4c02ae28424f9dfb43730446882b08d11de3378e6b33d0"
+
+[[files]]
 file = "config/defaultoptions/options.txt"
-hash = "b677b7589bf4fee1246d1bab88e241b94f613308d93b854ddf3ed2255c7b9a10"
+hash = "4faa7cbbb0fdcd929943d65a10399e18a938f0e26f4afd9ae5cd934ed1c29104"
 
 [[files]]
 file = "config/immersiveengineering-server.toml"

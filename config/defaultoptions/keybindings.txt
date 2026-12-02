@@ -1,0 +1,14 @@
+key_key.bookofdragons.target_lock:key.keyboard.unknown
+key_key.punchy_moves.free_camera:key.keyboard.unknown
+key_key.atmospherics.open:key.keyboard.unknown
+key_justzoom.keybinds.keybind.open_options:key.keyboard.unknown
+key_key.inventorysorter.sort:key.keyboard.unknown
+key_key.sophisticatedcore.sort:key.keyboard.unknown
+key_key.travelers_lantern.toggle:key.keyboard.x
+key_key.tidypockets.sort:key.keyboard.unknown
+key_key.tidypockets.lock:key.keyboard.unknown
+key_key.tidypockets.palette:key.keyboard.r
+key_key.tidypockets.search:key.keyboard.unknown
+key_key.tidypockets.deposit:key.keyboard.unknown
+key_key.tidypockets.restock:key.keyboard.unknown
+key_key.tidypockets.quickstack:key.keyboard.unknown
