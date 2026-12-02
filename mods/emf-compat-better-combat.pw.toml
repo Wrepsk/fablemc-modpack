@@ -1,0 +1,13 @@
+name = "EMF Compat: Better Combat"
+filename = "emf_compat_better_combat_neoforge_1.21.1_2.1.2.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "577e4ae73f715e6e0cdb1ddcc73535d54bd7845d"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 9524653
+project-id = 1605147
